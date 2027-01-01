@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Chlorida · Gameplay Designer &amp; Game Prototyper · The Plexus &amp; Criminal Love">
+<meta name="theme-color" content="#041f2d"><link rel="canonical" href="https://chlorida.github.io/">
+<link rel="alternate" hreflang="en" href="https://chlorida.github.io/?lang=en">
+<link rel="alternate" hreflang="ru" href="https://chlorida.github.io/?lang=ru">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chlorida · Gameplay Designer &amp; Game Prototyper">
+<meta property="og:description" content="Watch two games in 30 seconds. Explore jump timing, character reactions and interactive cleanup in Godot and Unreal Engine.">
+<meta property="og:url" content="https://chlorida.github.io/">
+<meta property="og:image" content="https://chlorida.github.io/preview.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lumi from The Plexus swimming beneath the summer resort.">
+<meta name="twitter:card" content="summary_large_image">
+<title>Chlorida · Gameplay Designer &amp; Game Prototyper</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="sea.css">
+<script defer src="current.js"></script></head>
+<body><main id="sea" tabindex="0" aria-describedby="instruction">
+<div id="backup" aria-hidden="true"></div>
+<canvas id="water" role="img"></canvas>
+<header><h1>Хлорида</h1><p><span id="jobFirst">Геймдизайнер</span> <span id="jobLast">и разработчик прототипов</span></p>
+<a id="rushes" href="#reel" aria-haspopup="dialog" data-guide="reel">
+ <span class="reelLens" aria-hidden="true"><i></i><i></i>
+ <svg viewBox="0 0 84 68" fill="none">
+ <path d="M24 13Q7 6 1 32M23 56q-14 3-19-9M32 9C64-1 75 29 65 46S26 70 16 48C7 29 20 14 32 9Z" stroke="#fdba74" stroke-width="2.5" stroke-linecap="round"/>
+ <path d="M28 13C46 1 72 16 68 37c-3 19-28 32-45 16C8 39 15 21 28 13Z" stroke="#fffae5" stroke-width="2.5" fill="#06263aaa"/>
+ <path d="M34 22Q46 26 56 34 47 42 34 47q-2-12 0-25Z" fill="#fffae5"/>
+ <path d="M22 30q2-9 10-12M58 48q4-3 5-10M70 18q3-5 11-7m-7 12l6-1" stroke="#ffe2a6" stroke-width="2.3" stroke-linecap="round"/></svg></span>
+ <span><strong></strong><small>Godot · Unreal Engine</small></span>
+</a></header>
+
+<span class="read" id="instruction"></span>
+<span class="read" role="status" id="report"></span>
+<div id="hint" aria-hidden="true"><i></i><span></span></div>
+<section id="test" aria-labelledby="mark" hidden inert>
+ <a href="#" id="return">Хлорида</a>
+ <div id="mark"><span>The Plexus</span><h2><em></em> <small></small></h2></div>
+ <div id="paths" hidden><span id="one"><b></b> <i></i></span><span id="two"><b></b> <i></i></span></div>
+ <div id="edgeMark"></div><div id="catchPoint"></div>
+ <div id="score">
+  <div id="result"></div><output id="time" for="instant"></output>
+  <input id="instant" type="range" min="-60" max="180" value="80" step="1">
+  <div id="legend" aria-hidden="true"><span>−60</span><span></span><span>+115</span><span>+180</span></div>
+  <div id="links"><a id="example" href="#jump"></a><a href="#about" id="open"></a></div>
+ </div>
+ <a id="takeIt" href="#work" data-guide="footage" aria-controls="album">
+  <span class="developing" aria-hidden="true"><i></i><b></b><em></em><em></em><em></em></span>
+  <span class="footageLabel"><strong></strong><small></small></span>
+  <svg aria-hidden="true" class="tow" viewBox="0 0 56 68" fill="none">
+   <path d="M6 4c18 0 31 9 32 19 1 11-19 17-22 8-2-8 12-10 18 2 4 9 2 20-2 28" stroke="#ffb571" stroke-width="2.7" stroke-linecap="round"/>
+   <path d="M18 45c7 4 11 10 14 16 6-7 11-11 20-15-9 5-15 13-21 20-3-7-8-14-13-21Z" fill="#ffcd92" stroke="#ffcd92" stroke-linejoin="round" stroke-width="1.7"/>
+   <path d="M6 4q6-1 16 3M16 31q2 5 8 4" stroke="#fffae5" stroke-width="1.7" stroke-linecap="round"/>
+  </svg>
+ </a>
+</section>
+</main>
+<nav id="dock" aria-label="Портфолио">
+ <a href="#" data-page="sea" data-guide="home" id="homeSign">Хлорида</a>
+ <a href="#work" data-page="work" data-guide="works" data-i="work">Работы</a>
+ <a href="#contact" data-page="contact" data-guide="about" data-i="contact">Связь</a>
+ <a href="Chlorida-RU.pdf" data-guide="resume" download id="quickCV" data-i="shortCV">Резюме</a>
+ <button type="button" class="musicKey" id="sound" data-guide="music"></button>
+ <a id="locale" href="?lang=en" lang="en">EN</a>
+</nav>
+<section id="album" aria-keyshortcuts="P" aria-describedby="pauseHint" tabindex="-1" aria-label="Работы и контакты" hidden>
+ <span id="pauseHint" class="read" data-i="pauseHint">P — остановить или продолжить движение фона.</span>
+ <article id="plexus" class="feature" aria-labelledby="plexusTitle">
+  <div class="noon" aria-hidden="true"><div class="fronds"></div><canvas></canvas></div>
+  <div class="pageMark"><span>01</span><span>Godot</span><a href="#criminal-love" data-page="criminal-love" data-guide="skip">Criminal Love ↓</a></div>
+  <div class="lead"><h2 tabindex="-1" id="plexusTitle"><span>The Plexus</span></h2>
+  <div class="copy">
+   <h3 data-i="jumpTitle">На краю лета</h3>
+   <p data-i="jumpText">Луми бежит по галерее летнего отеля. После схода с края ещё 115 мс можно оттолкнуться.</p>
+   <div class="choices"><button type="button" class="notebook" data-part="plexus" data-guide="project" data-i="inside">Разбор игры</button>
+   <a class="action" href="#jump" data-page="jump" data-guide="enter" data-i="tryIt">Сравнить два прыжка</a></div>
+  </div></div>
+  <figure id="camera" class="film">
+   <div class="window">
+    <div class="take"><video muted playsinline preload="none" data-film="side" disablepictureinpicture></video></div>
+    <div class="take alt"><video muted playsinline preload="none" data-film="pier" disablepictureinpicture></video></div>
+    <div class="afterImage" aria-hidden="true"></div>
+    <div class="knife" aria-hidden="true"><i></i></div>
+    <input id="panorama" type="range" min="0" max="100" step="1" value="93" data-guide="angle" aria-label="Сравнить две камеры">
+   </div>
+   <figcaption>
+    <a class="watch" id="firstPlay" href="side.mp4" data-guide="play" role="button">Смотреть</a>
+    <span data-i="compare">Потяни, чтобы сменить ракурс</span>
+    <button id="shutter" data-guide="shutter" data-i="photo" type="button">Сделать снимок</button>
+   </figcaption>
+  </figure>
+  <div class="credit"><b data-i="role">Моя работа</b><p data-i="done">Геймплей, модели, музыка и голос Луми. Голоса остальных персонажей синтезированы.</p></div>
+  <div class="caption" data-i="capture">Кадры из игры · Один прыжок с двух камер</div>
+ </article>
+ <article id="criminal-love" class="feature night" aria-labelledby="loveTitle">
+  <div class="avenue" aria-hidden="true"><div class="avenueSky"></div><canvas></canvas></div>
+  <div class="pageMark"><span>02</span><span>Unreal Engine</span><a href="#plexus" data-page="plexus" data-guide="back">The Plexus ↑</a></div>
+  <div class="lead"><h2 tabindex="-1" id="loveTitle"><span>Criminal Love</span></h2>
+  <div class="copy">
+   <h3 data-i="streetTitle">Что остаётся после убийства?</h3>
+   <p data-i="streetText">В Нагиуре Юми может совершить убийство. У каждого пятна крови есть состояние. Впитавшая кровь ткань начинает оставлять разводы.</p>
+   <div class="choices"><button type="button" class="notebook" data-part="crime" data-guide="project" data-i="inside">Разбор игры</button>
+   <a class="action" href="#contact" data-page="contact" data-guide="about" data-i="talk">Обсудить проект</a></div>
+  </div></div>
+  <figure id="street" class="film">
+   <div class="window">
+    <div class="take"><video muted playsinline preload="none" disablepictureinpicture data-film="crossing"></video></div>
+    <div id="filmSurface" aria-hidden="true" data-guide="play"></div>
+    <input id="stride" type="range" min="0" max="1000" step="1" value="0" data-guide="route" aria-label="Листать игровые фрагменты">
+    <div class="filmline"><i></i></div>
+   </div>
+   <figcaption>
+    <a class="watch" id="secondPlay" href="crossing.mp4" data-guide="play" role="button">Смотреть</a>
+    <span id="landmark">Ближний бой</span>
+   </figcaption>
+  </figure>
+  <div class="credit"><b data-i="focus">Моя работа</b><p data-i="routeText">Геймдизайн и прототипирование. Ближний бой, кровь, уборка и вождение.</p></div>
+  <div class="caption" data-i="streetCaption">Запись из прототипа · Нагиура</div>
+ </article>
+ <article id="contact" aria-labelledby="signature">
+  <div class="eventide" aria-hidden="true"><canvas id="quay"></canvas><canvas id="flock"></canvas></div>
+  <button type="button" class="shallows" data-guide="splash" data-i="splash" disabled>Коснись воды</button>
+  <div class="postprint" aria-hidden="true"></div>
+  <div class="profile">
+   <div class="profession" data-i="job">Gameplay Designer &amp; Game Prototyper</div>
+   <h2 id="signature" tabindex="-1">Хлорида</h2>
+   <p data-i="bio">Проектирую игровые механики и собираю прототипы в Godot и Unreal Engine. Работаю с моделями и анимацией в Cascadeur. Общаюсь на русском и английском.</p>
+   <div class="contactLine"><div class="mailRow"><a data-guide="mail" href="mailto:chloridalore@gmail.com">chloridalore@gmail.com</a><button type="button" data-guide="copy" id="copyMail"></button><span id="copied" role="status"></span></div>
+   <a data-guide="telegram" href="https://t.me/ChloridaLore" target="_blank" rel="noopener noreferrer">@ChloridaLore</a></div>
+   <div class="footnote"><a data-guide="resume" download id="resume" href="Chlorida-RU.pdf" data-i="resume">Резюме · PDF</a><a href="#work" data-page="work" data-guide="back" data-i="back">К работам ↑</a></div>
+   <small class="recordLabel"><span class="ruLabel">В записи «Прибой» звучат барабаны </span><span class="enLabel">Drums on “Breakers” by </span><a href="https://freepats.zenvoid.org/Percussion/acoustic-drum-kit.html" target="_blank" rel="noopener noreferrer" data-guide="works">Lars Muldjord · FreePats</a> <span class="ruLabel">(с обработкой)</span><span class="enLabel">(processed)</span> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" data-guide="works">CC BY 4.0</a></small>
+  </div>
+ </article>
+</section>
+<dialog id="field" aria-labelledby="fieldTitle">
+ <span class="emulsion" aria-hidden="true"></span>
+ <div class="fieldBar">
+  <strong id="fieldIndex"></strong>
+  <button type="button" class="fieldLang"></button>
+  <button type="button" id="fieldExit" aria-label="Закрыть разбор"></button>
+ </div>
+ <div class="spread">
+  <figure>
+   <div id="evidence" aria-describedby="fieldCap"><video id="insert" muted playsinline disablepictureinpicture preload="none" hidden></video><span class="overprint" aria-hidden="true"><canvas width="1120" height="630"></canvas></span><button id="screenPlay" type="button" hidden></button><div class="cleanWall"></div><input id="wallSplit" type="range" min="0" max="100" value="48" hidden></div>
+   <figcaption id="fieldCap"></figcaption>
+  </figure>
+  <div id="explanation" aria-live="polite">
+   <strong id="fieldKicker"></strong>
+   <h2 id="fieldTitle"></h2>
+   <p id="fieldText"></p>
+   <a id="fieldLink" class="action" href="#jump"></a>
+  </div>
+ </div>
+ <div class="fieldStep">
+  <button type="button" id="fieldPrev"></button>
+  <div class="chapters" role="group"></div>
+  <button type="button" id="fieldNext"></button>
+ </div>
+</dialog>
+<dialog id="reel" aria-label="Хлорида · Две игры за 30 секунд">
+ <div class="booth">
+  <nav class="boothNav">
+   <a id="shortExit" data-guide="close" href="#"></a>
+   <div class="shortBy"><h2 id="shortTitle"></h2><span data-i="job"></span></div>
+   <a id="shortCV" href="Chlorida-RU.pdf" data-guide="resume" download data-i="shortCV">Резюме</a>
+   <button class="musicKey" id="shortSound" data-guide="music" type="button"></button>
+   <button id="shortLang" type="button" class="fieldLang" data-guide="language"></button>
+  </nav>
+  <div class="projection">
+   <div class="gate">
+    <button id="shortSurface" type="button" data-guide="pause" aria-describedby="shortLine">
+     <video id="shortFilm" preload="none" disablepictureinpicture playsinline muted loop></video>
+     <span id="shortHold" aria-hidden="true"></span>
+    </button>
+    <div class="transport">
+     <button id="shortPlay" type="button" data-guide="pause"></button>
+     <div class="reelTrack"><i></i><input id="shortTime" data-guide="route" type="range" min="0" max="899" value="0" step="1"></div>
+     <time id="shortClock">0:00 / 0:30</time>
+    </div>
+   </div>
+  </div>
+  <section class="logline">
+   <div class="slug"><span id="shortArt" aria-hidden="true"></span><span id="shortGame"></span><small id="shortTech"></small></div>
+   <p id="shortLine" aria-live="polite" aria-atomic="true"></p>
+  </section>
+  <nav class="shortLinks">
+   <a href="#plexus" data-page="plexus" data-guide="works">The Plexus</a>
+   <a href="#criminal-love" data-page="criminal-love" data-guide="works">Criminal Love</a>
+   <a href="#contact" data-page="contact" data-guide="about" data-i="talk">Обсудить проект</a>
+  </nav>
+ </div>
+</dialog><aside id="printEdition">
+ <div id="english" lang="en">
+  <nav><a href="#russian" lang="ru">Русский</a><a href="Chlorida-EN.pdf" download="Chlorida-EN.pdf">Résumé · PDF</a></nav>
+  <h1>Chlorida</h1><p>Gameplay Designer &amp; Game Prototyper</p>
+  <address><a href="mailto:chloridalore@gmail.com">chloridalore@gmail.com</a><a href="https://t.me/ChloridaLore" rel="noopener noreferrer">@ChloridaLore</a></address>
+  <figure><div class="summer"></div><figcaption>The Plexus · Godot</figcaption></figure>
+  <p>A summer platformer with hidden horror. I designed the gameplay, made the models and music, and voiced Lumi. The other voices are AI-generated. A 115 ms grace period lets Lumi jump even if the player presses just after leaving an edge.</p>
+  <figure><div class="walk"></div><figcaption>Criminal Love · Unreal Engine</figcaption></figure>
+  <p>I designed and prototyped close combat, blood simulation, cleanup and driving in Nagiura. Yumi can drive away after a murder, but the blood stays at the scene. A saturated cloth leaves streaks. Search mode marks the remaining traces in blue so the player knows where to use peroxide.</p>
+ </div>
+ <div id="russian" lang="ru">
+  <nav><a href="#english" lang="en">English</a><a href="Chlorida-RU.pdf" download="Chlorida-RU.pdf">Резюме · PDF</a></nav>
+  <h1>Хлорида</h1><p>Геймдизайнер и разработчик прототипов</p>
+  <address><a href="mailto:chloridalore@gmail.com">chloridalore@gmail.com</a><a href="https://t.me/ChloridaLore" rel="noopener noreferrer">@ChloridaLore</a></address>
+  <figure><div class="summer"></div><figcaption>The Plexus · Godot</figcaption></figure>
+  <p>Летний платформер со скрытым хоррором. Я сделала геймплей, модели и музыку, а ещё озвучила Луми. Голоса остальных персонажей синтезированы. Луми может прыгнуть ещё 115 мс после схода с края. Это помогает, если игрок немного опоздал с нажатием.</p>
+  <figure><div class="walk"></div><figcaption>Criminal Love · Unreal Engine</figcaption></figure>
+  <p>Моя работа — геймдизайн и прототипирование. В игре об убийствах в Нагиуре я связала ближний бой, симуляцию крови и уборку. Ткань впитывает кровь и начинает оставлять разводы. Синим подсвечены следы, которые нужно удалить перекисью. По городу можно ездить на автомобиле.</p>
+ </div>
+</aside>
+
+<dialog id="notes" aria-labelledby="topic">
+ <a href="#jump" id="close">×</a><button type="button" class="fieldLang" id="notesLang"></button>
+ <h2 id="topic"></h2><p></p><p></p><p></p><p></p>
+</dialog>
+</body></html>
